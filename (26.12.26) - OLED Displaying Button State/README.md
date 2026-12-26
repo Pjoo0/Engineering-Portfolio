@@ -3,7 +3,7 @@
 - 1x OLED screen 128x64, I2C
 - 1x Pushbutton
 - 1x Red LED
-- 220ohm Resistor
+- 1x 220ohm Resistor
 - There's also a few leftover things from a previous project which is unimportant. (Not part of the circuit)
 
 Took about 2.5h to make, I think that I've learned plenty of stuff, 
