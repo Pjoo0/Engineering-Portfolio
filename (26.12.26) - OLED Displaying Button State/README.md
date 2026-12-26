@@ -9,7 +9,7 @@
 Took about 2.5h to make, I think that I've learned plenty of stuff, 
 which I'll probably consolidate in my future projects.
 
-Basically, when you press the button, the OLED will display "True". When the button is not pressed, the OLED screen will display "False".
+Basically, when you press the button, the OLED will display "True" along with a red LED lighting up. When the button is not pressed, the OLED screen will display "False" and the red LED will remain off.
 
 ![Button not pressed](button%20not%20pressed.png)
 ![Button pressed](button%20pressed.png)
